@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.dvc/cache/
+*.pkl
+# Keep model artifacts like columns.json and metrics.json in repo; ignore only pickles
+model/*.pkl
